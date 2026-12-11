@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://schools.voddic.com.ng/sitemap_index.xml
